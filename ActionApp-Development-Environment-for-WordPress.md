@@ -1,11 +1,16 @@
 # Welcome
-Overview## 
+## Overview
 This plugin is designed to provide a full development environment to create advanced web based applications using a common UI across environments.
 
-Learn More## 
+## Learn More
 Complete documentation is/will be available on our website.
 
-Plugin Website## 
+## Plugin Website
 [https://wp.actionapp.hookedup.com](https://wp.actionapp.hookedup.com)
 
+## License
+Client side is MIT, WP side is GPLv3
 
+#Author
+Joseph Francis
+hookedup, inc.

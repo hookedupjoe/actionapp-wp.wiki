@@ -11,6 +11,6 @@ Complete documentation is/will be available on our website.
 ## License
 Client side is MIT, WP side is GPLv3
 
-#Author
-Joseph Francis
+## Written and Supported by
 hookedup, inc.
+
